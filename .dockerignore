@@ -3,5 +3,9 @@ dist
 .git
 .env
 .env.*
+data/
+**/data/
+*.session
+*.session.*
 .manus-logs
 *.manus-starter-*

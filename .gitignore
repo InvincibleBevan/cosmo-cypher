@@ -13,6 +13,7 @@ build/
 .env.development.local
 .env.test.local
 .env.production.local
+!/.env.example
 
 # IDE and editor files
 .vscode/
@@ -45,6 +46,9 @@ pids
 *.seed
 *.pid.lock
 *.bak
+data/
+*.session
+*.session.*
 
 # Coverage directory used by tools like istanbul
 coverage/

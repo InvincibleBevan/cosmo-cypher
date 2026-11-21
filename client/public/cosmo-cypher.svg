@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">COSMO-CYPHER orbital mark</title>
+  <rect width="64" height="64" rx="15" fill="#071217"/>
+  <circle cx="32" cy="32" r="19" fill="none" stroke="#55e6e2" stroke-width="1.8" opacity=".65"/>
+  <path d="M9 39.5C14.2 27.7 22.4 20.6 33.7 18.5c8.1-1.5 14.5.6 18.8 5.8" fill="none" stroke="#55e6e2" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M24.6 42.4a12.1 12.1 0 1 1 16.6-17.3" fill="none" stroke="#55e6e2" stroke-width="4.2" stroke-linecap="round"/>
+  <circle cx="51.5" cy="24.1" r="4" fill="#55e6e2"/>
+  <circle cx="13.8" cy="41.4" r="2.4" fill="#edb877"/>
+</svg>
